@@ -10,13 +10,12 @@ Full-Stack Software Engineer | Backend Development | AI & APIs
   🤖 Building with AI
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/khushi-bhandari-2304kb/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin">
-  </a>
-  <a href="https://github.com/khushi1067">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github">
-  </a>
+ <p align="center">
+
+ <p align="center">
+  <a href="https://www.linkedin.com/in/khushi-bhandari-2304kb/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a> <a href="https://github.com/khushi1067"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a> <a href="https://khushi1067.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+</p>
+
 </p>
 
 ---
@@ -109,44 +108,19 @@ learning progress, blockers and development goals.
 
 ---
 
-## 📈 GitHub Activity
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=khushi1067&show_icons=true&hide_border=true"
-    height="165"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=khushi1067&layout=compact&hide_border=true"
-    height="165"
-  />
-</p>
-
----
-
-## 🐍 My Contributions
-
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/khushi1067/khushi1067/output/github-contribution-grid-snake.svg"
-    alt="Contribution Snake"
-  />
-</p>
-
----
-
 ## 🤝 Let's Connect
 
 I'm always interested in learning new technologies, collaborating on
 interesting projects, and connecting with other developers.
 
 <p align="center">
+<a href="mailto:khushibhandari.k5@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Let's%20Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
   <a href="https://www.linkedin.com/in/khushi-bhandari-2304kb/">
     <img src="https://img.shields.io/badge/LinkedIn-Khushi%20Bhandari-blue?style=for-the-badge&logo=linkedin">
   </a>
+  
 </p>
 
 ⭐ Thanks for visiting my profile!
